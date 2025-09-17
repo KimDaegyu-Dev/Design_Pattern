@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# JavaScript
+dist/
+build/
+out/
+coverage/
+
+# Vite
+.vite/
+
+# Rust
+target/
+Cargo.lock
+
+# WASM
+pkg/
+*.wasm
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# 기타
+*.log
+*.tmp
+*.swp
